@@ -1,0 +1,3 @@
+.role-tabs { display: flex; flex-wrap: wrap; gap: .45rem; margin: 1.3rem 0; }
+.role-tabs a { border: 1px solid #d5d9cf; border-radius: 4px; padding: .45rem .7rem; color: #4d6050; text-decoration: none; font-size: .82rem; }
+.role-tabs a.is-active { background: #263b2c; border-color: #263b2c; color: white; }
